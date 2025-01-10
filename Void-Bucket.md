@@ -2,7 +2,6 @@ The void bucket will destroy any liquid put into it. Scooping up water or lava w
 ## Recipe
 ![javaw_icSwAulZeu](https://github.com/user-attachments/assets/7e4bd41f-9314-4482-9e05-79da498102a2)
 
-### Demonstration
-***
+## Demonstration
 https://github.com/user-attachments/assets/f0c4d146-b21c-4162-bb6e-7d7e4c69c85a
 
