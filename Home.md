@@ -11,7 +11,7 @@ Mod downloads are available on Modrinth, but this is first and foremost a datapa
 | [Grass Starter](https://github.com/maybejake/Jakes-Build-Tools/wiki/Grass-Starter) | ![grass_starter](https://github.com/user-attachments/assets/7407580a-99c8-4029-9255-49bbc36feca4) |
 | [Experience Flask](https://github.com/maybejake/Jakes-Build-Tools/wiki/Experience-Flask) | ![experience_flask_3](https://github.com/user-attachments/assets/f37cc9aa-c716-49d7-aefb-71b41b68fda8) |
 | [Item Magnet](https://github.com/maybejake/Jakes-Build-Tools/wiki/Item-Magnet) | ![item_magnet](https://github.com/user-attachments/assets/7f23c2af-9cba-42b1-b60b-120096d53e3a) |
-| [https://github.com/maybejake/Jakes-Build-Tools/wiki/Void-Bundle](Void Bundle) | ![void_bundle](https://github.com/user-attachments/assets/ca817b55-e199-4352-b7d5-ca378a48f183) |
+| [Void Bundle](https://github.com/maybejake/Jakes-Build-Tools/wiki/Void-Bundle) | ![void_bundle](https://github.com/user-attachments/assets/ca817b55-e199-4352-b7d5-ca378a48f183) |
 | Trowels | ![iron_trowel](https://github.com/user-attachments/assets/59c476e7-c230-4343-96e2-e58ad97d9bf1) |
 | Chisels | ![iron_chisel](https://github.com/user-attachments/assets/a11b8f6b-87b4-41f8-b381-e76d0cb1eb7a) |
 | Rope Ladder | ![rope_ladder](https://github.com/user-attachments/assets/44009e75-c494-45a7-90ca-23754e5abf10) |
