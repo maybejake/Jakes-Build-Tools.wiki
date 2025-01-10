@@ -13,6 +13,6 @@ Mod downloads are available on Modrinth, but this is first and foremost a datapa
 | [Item Magnet](https://github.com/maybejake/Jakes-Build-Tools/wiki/Item-Magnet) | ![item_magnet](https://github.com/user-attachments/assets/7f23c2af-9cba-42b1-b60b-120096d53e3a) |
 | [Void Bundle](https://github.com/maybejake/Jakes-Build-Tools/wiki/Void-Bundle) | ![void_bundle](https://github.com/user-attachments/assets/ca817b55-e199-4352-b7d5-ca378a48f183) |
 | [Trowels](https://github.com/maybejake/Jakes-Build-Tools/wiki/Trowels) | ![iron_trowel](https://github.com/user-attachments/assets/59c476e7-c230-4343-96e2-e58ad97d9bf1) |
-| Chisels | ![iron_chisel](https://github.com/user-attachments/assets/a11b8f6b-87b4-41f8-b381-e76d0cb1eb7a) |
+| [Chisels](https://github.com/maybejake/Jakes-Build-Tools/wiki/Chisels) | ![iron_chisel](https://github.com/user-attachments/assets/a11b8f6b-87b4-41f8-b381-e76d0cb1eb7a) |
 | Rope Ladder | ![rope_ladder](https://github.com/user-attachments/assets/44009e75-c494-45a7-90ca-23754e5abf10) |
 | Tape Measure | ![tape_measure_in](https://github.com/user-attachments/assets/eea9e624-302e-4e98-aeaa-94f464b1d661) |
