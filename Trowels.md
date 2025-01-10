@@ -1,5 +1,7 @@
 Trowels are a new type of tool that can place blocks randomly from your hotbar when you right click with them in your hand. Any placeable block on your hotbar can be placed by the trowel, and they are chosen at random. Blocks placed by the trowel also have normal rotation, as if they were being placed by a person!
 
+Like the chisels, trowels are compatible with unbreaking.
+
 ## Recipes
 ### Iron Trowel:
 
