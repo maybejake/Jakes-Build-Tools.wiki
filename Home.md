@@ -1,0 +1,17 @@
+Jake's Build Tools is a datapack that adds several useful quality-of-life tools and items that help the player in many ways! These items were specifically designed to fit the vibe of vanilla minecraft, and to not break normal progression or the vanilla gameplay loop too much. 
+
+Mod downloads are available on Modrinth, but this is first and foremost a datapack. This means that there may be some quirks that set it aside from other mods made specifically for their respective mod loaders.
+
+|Items|   |
+|---|---|
+| Void Bucket | ![void_bucket](https://github.com/user-attachments/assets/64d921a4-e960-44ef-9478-1ea9876d5f2a) |
+| Hammer | ![hammer](https://github.com/user-attachments/assets/121fe4be-2527-4516-900d-401e2f95ec21) |
+| Hardhat | ![hardhat](https://github.com/user-attachments/assets/20b17ce8-400a-4da7-a24f-c3369035b331) |
+| Mob Bag | ![mob_bag_empty](https://github.com/user-attachments/assets/6016d87b-d8ee-4754-8a3f-853bea564d79) |
+| Grass Starter | ![grass_starter](https://github.com/user-attachments/assets/7407580a-99c8-4029-9255-49bbc36feca4) |
+| Experience Flask | ![experience_flask_3](https://github.com/user-attachments/assets/f37cc9aa-c716-49d7-aefb-71b41b68fda8) |
+| Item Magnet | ![item_magnet](https://github.com/user-attachments/assets/7f23c2af-9cba-42b1-b60b-120096d53e3a) |
+| Trowels | ![iron_trowel](https://github.com/user-attachments/assets/59c476e7-c230-4343-96e2-e58ad97d9bf1) |
+| Chisels | ![iron_chisel](https://github.com/user-attachments/assets/a11b8f6b-87b4-41f8-b381-e76d0cb1eb7a) |
+| Rope Ladder | ![rope_ladder](https://github.com/user-attachments/assets/44009e75-c494-45a7-90ca-23754e5abf10) |
+| Tape Measure | ![tape_measure_in](https://github.com/user-attachments/assets/eea9e624-302e-4e98-aeaa-94f464b1d661) |
