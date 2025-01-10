@@ -8,7 +8,7 @@ Mod downloads are available on Modrinth, but this is first and foremost a datapa
 | [Hammer](https://github.com/maybejake/Jakes-Build-Tools/wiki/Hammer) | ![hammer](https://github.com/user-attachments/assets/121fe4be-2527-4516-900d-401e2f95ec21) |
 | [Hardhat](https://github.com/maybejake/Jakes-Build-Tools/wiki/Hardhat) | ![hardhat](https://github.com/user-attachments/assets/20b17ce8-400a-4da7-a24f-c3369035b331) |
 | [Mob Bag](https://github.com/maybejake/Jakes-Build-Tools/wiki/Mob-Bag) | ![mob_bag_empty](https://github.com/user-attachments/assets/6016d87b-d8ee-4754-8a3f-853bea564d79) |
-| Grass Starter | ![grass_starter](https://github.com/user-attachments/assets/7407580a-99c8-4029-9255-49bbc36feca4) |
+| [Grass Starter](https://github.com/maybejake/Jakes-Build-Tools/wiki/Grass-Starter) | ![grass_starter](https://github.com/user-attachments/assets/7407580a-99c8-4029-9255-49bbc36feca4) |
 | Experience Flask | ![experience_flask_3](https://github.com/user-attachments/assets/f37cc9aa-c716-49d7-aefb-71b41b68fda8) |
 | Item Magnet | ![item_magnet](https://github.com/user-attachments/assets/7f23c2af-9cba-42b1-b60b-120096d53e3a) |
 | Trowels | ![iron_trowel](https://github.com/user-attachments/assets/59c476e7-c230-4343-96e2-e58ad97d9bf1) |
