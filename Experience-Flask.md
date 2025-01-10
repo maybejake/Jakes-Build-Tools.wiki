@@ -2,12 +2,10 @@ The experience flask is a method of storing experience points. Right clicking wi
 
 The conversion rate is 1:1, all experience originally put into a flask is returned when smashed!
 
-### Recipe
-***
+## Recipe
 ![Nh7DTSwz90](https://github.com/user-attachments/assets/9ac412c5-90a6-40d2-8f71-6b295963b98d)
 
-### Demonstration
-***
+## Demonstration
 https://github.com/user-attachments/assets/1e3002d4-cd56-44f5-a258-6f712e83517b
 
 
