@@ -1,6 +1,6 @@
 The hammer works just like a normal pickaxe, but will instead break a 3x3 area around the block broken with it. It's enchantable like a normal pickaxe, and all pickaxe compatible enchantments will work with it. It can break approximately 16200 blocks without any unbreaking enchantments.
 
-It's recipe makes use of a heavy core, which is obtainable from [ominous vaults](https://minecraft.wiki/w/Ominous_Vault) in trial chambers.
+It's recipe makes use of a [heavy core](https://minecraft.wiki/w/Heavy_Core), which is obtainable from [ominous vaults](https://minecraft.wiki/w/Ominous_Vault) in trial chambers.
 
 ### Recipe
 ***
