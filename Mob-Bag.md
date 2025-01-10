@@ -2,11 +2,9 @@ The Mob Bag can store a singe non-hostile mob inside of it. Right clicking with 
 
 The contents of the mob bag are unique to each bag, so the player can have and store as many as they wish!
 
-### Recipe
-***
+## Recipe
 ![jsLJnmhGzS](https://github.com/user-attachments/assets/6c086845-95ae-4f63-9446-a31bbbfbca85)
 
-### Demonstration
-***
+## Demonstration
 https://github.com/user-attachments/assets/fe7f042f-bf8f-44c2-88d3-a0c940974dcb
 
