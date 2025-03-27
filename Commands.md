@@ -2,6 +2,7 @@ Jake's Build Tools has a set of commands that can be used to give the items in t
 
 |Item|Command|
 |---|---|
+| Block Wrench | `/function jbt:wrench/give` |
 | Void Bucket | `/function jbt:bucket/give` |
 | Hammer | `/function jbt:hammer/give` |
 | Hardhat | `/function jbt:hardhat/give` |
