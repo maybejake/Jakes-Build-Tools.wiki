@@ -1,4 +1,4 @@
-When held in your mainhandor offhand, the item magnet will pull any items within a 7 block radius towards you. This effect overpowers gravity, allowing items that are falling to also move towards you to be picked up.
+When held in your mainhand or offhand, the item magnet will pull any items within a 7 block radius towards you. This effect overpowers gravity, allowing items that are falling to also move towards you to be picked up.
 
 When placed in an item frame, the effect is the same, and items will be pulled towards the item frame.
 
