@@ -7,6 +7,7 @@ The grass starter can turn dirt-like blocks into their grass-like counterparts. 
 https://github.com/user-attachments/assets/050104c4-e0fc-419b-850f-984b527dd182
 
 ## Transformations
+Note: Sneaking while converting netherrack will convert it into warped nylium! Not sneaking will convert it into crimson nylium!
 ![block conversions](https://github.com/user-attachments/assets/0dd79b5e-3803-4f2c-b194-ddeec90b1ad6)
 
 
