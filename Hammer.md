@@ -2,6 +2,8 @@ The hammer works just like a normal pickaxe, but will instead break a 3x3 area a
 
 It's recipe makes use of a [heavy core](https://minecraft.wiki/w/Heavy_Core), which is obtainable from [ominous vaults](https://minecraft.wiki/w/Ominous_Vault) in trial chambers.
 
+The hammer can be repaired in an anvil using copper ingots!
+
 ## Recipe
 ![PoIqC6DNYX](https://github.com/user-attachments/assets/875fbb4d-6c52-4ff4-9544-56b1fd7f59e4)
 
