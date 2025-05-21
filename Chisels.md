@@ -2,6 +2,8 @@ Chisels are a new type of tool that can replace blocks you aim at with the block
 
 Like the trowels, chisels are compatible with unbreaking.
 
+Chisels can be repaired in an anvil, diamond chisels use diamonds and iron chisels use iron ingots!
+
 ## Recipe
 ### Iron Chisel
 ![2doyQNR3H7](https://github.com/user-attachments/assets/0832bd36-644a-4657-b880-b39a93dd2740)
