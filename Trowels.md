@@ -2,6 +2,8 @@ Trowels are a new type of tool that can place blocks randomly from your hotbar w
 
 Like the chisels, trowels are compatible with unbreaking.
 
+Trowels can be repaired in an anvil, diamond trowels use diamonds and iron trowels use iron ingots!
+
 ## Recipes
 ### Iron Trowel:
 
