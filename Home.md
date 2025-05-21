@@ -17,3 +17,6 @@ Mod downloads are available on Modrinth, but this is first and foremost a datapa
 | [Chisels](https://github.com/maybejake/Jakes-Build-Tools/wiki/Chisels) | ![iron_chisel](https://github.com/user-attachments/assets/a11b8f6b-87b4-41f8-b381-e76d0cb1eb7a) |
 | [Rope Ladder](https://github.com/maybejake/Jakes-Build-Tools/wiki/Rope-Ladder) | ![rope_ladder](https://github.com/user-attachments/assets/44009e75-c494-45a7-90ca-23754e5abf10) |
 | [Tape Measure](https://github.com/maybejake/Jakes-Build-Tools/wiki/Tape-Measure) | ![tape_measure_in](https://github.com/user-attachments/assets/eea9e624-302e-4e98-aeaa-94f464b1d661) |
+
+# Commands
+Jake's Build Tools has a command for each item, that gives the item to you! They can be seen on this [this](https://github.com/maybejake/Jakes-Build-Tools/wiki/Commands) of the wiki!
