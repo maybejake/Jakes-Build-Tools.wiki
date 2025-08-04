@@ -1,6 +1,6 @@
 Jake's Build Tools is a datapack that adds several useful quality-of-life tools and items that help the player in many ways! These items were specifically designed to fit the vibe of vanilla minecraft, and to not break normal progression or the vanilla gameplay loop too much. 
 
-Mod downloads are available on Modrinth, but this is first and foremost a datapack. This means that there may be some quirks that set it aside from other mods made specifically for their respective mod loaders.
+Mod downloads are available on Modrinth, but this is first and foremost a datapack. This means that there may be some quirks that set it aside from other mods made specifically for their respective mod loaders. This also means that the items added will not appear in the creative inventory, or in mods like JEI or REI. 
 
 |Items|   |
 |---|---|
