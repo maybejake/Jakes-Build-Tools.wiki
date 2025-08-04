@@ -19,4 +19,4 @@ Mod downloads are available on Modrinth, but this is first and foremost a datapa
 | [Tape Measure](https://github.com/maybejake/Jakes-Build-Tools/wiki/Tape-Measure) | ![tape_measure_in](https://github.com/user-attachments/assets/eea9e624-302e-4e98-aeaa-94f464b1d661) |
 
 # Commands
-Jake's Build Tools has a command for each item, that gives the item to you! They can be seen on this [this](https://github.com/maybejake/Jakes-Build-Tools/wiki/Commands) of the wiki!
+Jake's Build Tools has a command for each item, that gives the item to you! They can be seen [here](https://github.com/maybejake/Jakes-Build-Tools/wiki/Commands)!
