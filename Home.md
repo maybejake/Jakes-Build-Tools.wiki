@@ -23,6 +23,6 @@ Mod downloads are available on Modrinth, but this is first and foremost a datapa
 Jake's Build Tools has a command for each item, that gives the item to you! They can be seen [here](https://github.com/maybejake/Jakes-Build-Tools/wiki/Commands)!
 
 # Pack Customisation
-Not a fan of one of the items in the pack? As of version 4.0, the pack is now modular! Inside of the data folder, you will find a bunch of folders named after each of the items in the pack. Just simply delete the folder of the item you want to remove! This will remove its code, recipe and advancements. 
+Not a fan of one of the items in the pack? As of version 4.0, the pack is now modular! Inside the pack zip, inside the data folder, you will find a bunch of folders named after each of the items in the pack. Just simply delete the folder of the item you want to remove! This will remove its code, recipe and advancements. 
 
 If you're using the mod version, you will need to open up the jar file using some software (such as winrar or 7zip), then follow the same steps as above.
