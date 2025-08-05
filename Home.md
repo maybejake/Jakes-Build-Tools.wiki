@@ -4,6 +4,7 @@ Mod downloads are available on Modrinth, but this is first and foremost a datapa
 
 |Items|   |
 |---|---|
+| [Mining Helmet](https://github.com/maybejake/Jakes-Build-Tools/wiki/Mining-Helmet) | <img width="32" height="32" alt="mining_helmet_item" src="https://github.com/user-attachments/assets/0d6efa75-e6a1-45c9-9733-9d50f4e20b79" /> |
 | [Block Wrench](https://github.com/maybejake/Jakes-Build-Tools/wiki/Block-Wrench) | ![wrench big](https://github.com/user-attachments/assets/7e49a5ec-5373-422d-b210-17787c0cb31e) |
 | [Void Bucket](https://github.com/maybejake/Jakes-Build-Tools/wiki/Void-Bucket) | ![void_bucket](https://github.com/user-attachments/assets/64d921a4-e960-44ef-9478-1ea9876d5f2a) |
 | [Hammer](https://github.com/maybejake/Jakes-Build-Tools/wiki/Hammer) | ![hammer](https://github.com/user-attachments/assets/121fe4be-2527-4516-900d-401e2f95ec21) |
