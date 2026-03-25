@@ -2,6 +2,7 @@ Jake's Build Tools has a set of commands that can be used to give the items in t
 
 |Item|Command|
 |---|---|
+| Owner's Manual | `/loot give @s loot jbt.main:owners_manual` |
 | Mining Helmet | `/loot give @s loot jbt.mining_helmet:mining_helmet` |
 | Block Wrench | `/loot give @s loot jbt.block_wrench:block_wrench` |
 | Void Bucket | `/loot give @s loot jbt.void_bucket:void_bucket` |
