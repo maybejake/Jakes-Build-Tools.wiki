@@ -32,3 +32,5 @@ If you're using the mod version, you will need to open up the jar file using som
 By nature of how Mojang made dialogs work, turning pages in the owner's manual will put a trigger message in the chat. This can be annoying for some players, here's 2 methods of disabling it:
 - Run `/gamerule send_command_feedback false`. This will disable command feedback altogether, which will affect the output of other commands.
 - Run `/function dcf:on`. This will only disable the `send_command_feedback` gamerule when someone has an owner's manual open.
+
+The dynamic command feedback setting applies to other datapacks of mine that use dialog books, such as [Crop & Kettle](https://github.com/maybejake/crop-and-kettle).
