@@ -27,3 +27,8 @@ Jake's Build Tools has a command for each item, that gives the item to you! They
 Not a fan of one of the items in the pack? As of version 4.0, the pack is now modular! Inside the pack zip, inside the data folder, you will find a bunch of folders named after each of the items in the pack. Just simply delete the folder of the item you want to remove! This will remove its code, recipe and advancements. From version 5.0 onwards, this will also remove the page of that tool from the Owner's Manual.
 
 If you're using the mod version, you will need to open up the jar file using some software such as winrar or 7zip, then follow the same steps as above.
+
+# Dynamic Command Feedback
+By nature of how Mojang made dialogs work, turning pages in the owner's manual will put a trigger message in the chat. This can be annoying for some players, here's 2 methods of disabling it:
+- Run `/gamerule send_command_feedback false`. This will disable command feedback altogether, which will affect the output of other commands.
+- Run `/function dcf:on`. This will only disable the `send_command_feedback` gamerule when someone has an owner's manual open.
