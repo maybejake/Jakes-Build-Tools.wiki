@@ -4,6 +4,8 @@ Like the trowels, chisels are compatible with unbreaking.
 
 Chisels can be repaired in an anvil, diamond chisels use diamonds and iron chisels use iron ingots!
 
+As of v5.0, the chisel now uses the item in the player's offhand!
+
 ## Recipe
 ### Iron Chisel
 ![2doyQNR3H7](https://github.com/user-attachments/assets/0832bd36-644a-4657-b880-b39a93dd2740)
